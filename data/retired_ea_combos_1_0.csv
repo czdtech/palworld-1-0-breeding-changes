@@ -1,0 +1,9 @@
+parent_a,parent_b,pre_1_0_child,verified_1_0_child,reason
+Penking,Bushi,Anubis,Sibelyx,Legacy override removed; (2070 + 1560 + 1) / 2 = 1815 matches Sibelyx (1810)
+Chillet,Quivern,Anubis,Hoodle,1.0 breeding power table updated; average resolves to Hoodle
+Mossanda,Rayhound,Grizzbolt,Lullu,Sanctuary boss cross-breed retired; Grizzbolt is same-species only
+Grizzbolt,Relaxaurus,Orserk,Reptyro,Sanctuary boss cross-breed retired; Orserk is same-species only
+Kitsun,Astegon,Shadowbeak,Relaxaurus,Sanctuary boss cross-breed retired; Shadowbeak is same-species only
+Vanwyrm,Anubis,Faleris,Reptyro,Base Faleris is same-species only (Faleris + Jormuntide -> Faleris Aqua works)
+Petallia,Mossanda,Lyleen,Valentail,Base Lyleen is same-species only (Lyleen + Menasting -> Lyleen Noct works)
+Frostallion,Anubis,Bastigor,Eidrolon,Bastigor is locked to Bastigor + Bastigor in 1.0
