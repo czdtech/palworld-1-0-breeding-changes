@@ -1,6 +1,6 @@
 # Palworld 1.0 Breeding Changes & Deterministic Combo Dataset Notes
 
-Open reference tables and verified parent-pair diffs for **Palworld 1.0** (`299` species, `44,851` deterministic breeding pair rows, snapshot `2026-07-30`).
+Open reference tables and verified parent-pair diffs for **Palworld 1.0** (`299` species, `44,851` deterministic breeding pair rows, PalCalc `v28` snapshot `2026-11-28`).
 
 - **Live Interactive Calculator (Pair / Parent / Multi-Step BFS Path Finder):** [https://palbreedingtool.com/](https://palbreedingtool.com/)
 - **Searchable 299-Pal 1.0 Breeding Chart:** [https://palbreedingtool.com/guides/breeding-chart/](https://palbreedingtool.com/guides/breeding-chart/)
@@ -117,7 +117,7 @@ Every Pal below is filtered out of random breeding-power averaging and requires 
 | #157 | [Celesdir](https://palbreedingtool.com/pals/celesdir/) | Gildane + Eikthyrdeer Terra | [Verify](https://palbreedingtool.com/?p1=GoldenHorse&p2=Deer_Ground) |
 | #157 | [Celesdir Noct](https://palbreedingtool.com/pals/celesdir-noct/) | Celesdir + Kitsun Noct | [Verify](https://palbreedingtool.com/?p1=WhiteDeer&p2=AmaterasuWolf_Dark) |
 | #159 | [Knocklem Ignis](https://palbreedingtool.com/pals/knocklem-ignis/) | Knocklem + Ragnahawk | [Verify](https://palbreedingtool.com/?p1=WingGolem&p2=RedArmorBird) |
-| #163 | [Snock Lux](https://palbreedingtool.com/pals/snock-lux/) | Snock + Turtacle Terra | [Verify](https://palbreedingtool.com/?p1=ElecSnail&p2=TentacleTurtle_Ground) |
+| #163 | [Snock Terra](https://palbreedingtool.com/pals/snock-lux/) | Snock + Turtacle Terra | [Verify](https://palbreedingtool.com/?p1=ElecSnail&p2=TentacleTurtle_Ground) |
 | #169 | [Solmora Lux](https://palbreedingtool.com/pals/solmora-lux/) | Solmora + Slowatt | [Verify](https://palbreedingtool.com/?p1=KingSunfish&p2=ElecLizard) |
 | #171 | [Eidrolon Ignis](https://palbreedingtool.com/pals/eidrolon-ignis/) | Eidrolon + Suzaku | [Verify](https://palbreedingtool.com/?p1=GhostDragon&p2=Suzaku) |
 | #186 | [Lyleen Noct](https://palbreedingtool.com/pals/lyleen-noct/) | Lyleen + Menasting | [Verify](https://palbreedingtool.com/?p1=LilyQueen&p2=DarkScorpion) |
@@ -155,7 +155,7 @@ CSV: [`data/same_species_locks_1_0.csv`](data/same_species_locks_1_0.csv) · Tra
 | #200 | [Frostallion](https://palbreedingtool.com/pals/frostallion/) | `Frostallion + Frostallion` |
 | #201 | [Neptilius](https://palbreedingtool.com/pals/neptilius/) | `Neptilius + Neptilius` |
 | #202 | [Jetragon](https://palbreedingtool.com/pals/jetragon/) | `Jetragon + Jetragon` |
-| #203 | [Panthalus](https://palbreedingtool.com/pals/panthalus/) | `Panthalus + Panthalus` |
+| #203 | [Panthalus](https://palbreedingtool.com/pals/panthalus/) | Unbreedable (`Panthalus + Panthalus -> Aegidron`) |
 
 ---
 
