@@ -1,0 +1,4163 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "clean_room": true,
+    "clean_room_policy": "numeric-enum-id-short-names-only; zero game prose, zero texture/asset paths",
+    "baseline": {
+      "source_version": "v28",
+      "steam_build_id": "25247047",
+      "pal_count": 299,
+      "matrix_pairs": 44851,
+      "standard_passives": 115,
+      "surgery_passives": 54,
+      "active_skills": 320
+    },
+    "target": {
+      "game_version": "Palworld v1.1 Side by Side",
+      "steam_app_id": 2394010,
+      "depot_id": 2394012,
+      "branch": "public",
+      "steam_build_id": "27199143",
+      "manifest_id": "3983503928244234837",
+      "timebuildupdated_unix": 1796634560,
+      "timeupdated_unix": 1797303653,
+      "pak_file": "Pal-LinuxServer.pak",
+      "pak_bytes": 4556022688,
+      "pak_sha256": "9a44f6f8147553f353591ecd398ae712541e6e8e847fc80d33b17a5e576b0c3a",
+      "extractor": "CUE4Parse 1.2.2.202607 (Apache-2.0)",
+      "usmap_required": false,
+      "mounted_files": 163785
+    },
+    "license": "MIT",
+    "repository": "https://github.com/czdtech/palworld-1-0-breeding-changes",
+    "live_tracker": "https://palbreedingtool.com/guides/palworld-1-1-side-by-side/"
+  },
+  "q1_breeding_and_roster_diff": {
+    "baseline_299_pal_stat_diffs_count": 0,
+    "baseline_299_pal_stat_diffs": [],
+    "dt_pal_combi_unique_total_rows": 266,
+    "dt_pal_combi_unique_in_play_rows": 259,
+    "matrix_44851_changed_pairs_count": 8,
+    "matrix_44851_changed_pairs": [
+      {
+        "parent_a": {
+          "id": "FlowerDoll",
+          "dex": 89,
+          "bp": 1720,
+          "en": "Petallia",
+          "zh_hans": "花丽娜",
+          "ja": "フラリーナ"
+        },
+        "parent_b": {
+          "id": "LeafPrincess",
+          "dex": 125,
+          "bp": 1990,
+          "en": "Lullu",
+          "zh_hans": "春彩娘",
+          "ja": "フワフラワ"
+        },
+        "formula_target_bp": 1855,
+        "old_child_v105": {
+          "id": "BlueDragon",
+          "dex": 41,
+          "bp": 1830,
+          "en": "Azurobe",
+          "zh_hans": "碧海龙",
+          "ja": "アズレーン"
+        },
+        "new_child_v11": {
+          "id": "LilyQueen",
+          "dex": 186,
+          "bp": 240,
+          "en": "Lyleen",
+          "zh_hans": "百合女王",
+          "ja": "リリクイン"
+        },
+        "dt_combi_unique_row": "261"
+      },
+      {
+        "parent_a": {
+          "id": "ThunderBird",
+          "dex": 96,
+          "bp": 1690,
+          "en": "Beakon",
+          "zh_hans": "迅雷鸟",
+          "ja": "ライバード"
+        },
+        "parent_b": {
+          "id": "GrassPanda",
+          "dex": 102,
+          "bp": 2060,
+          "en": "Mossanda",
+          "zh_hans": "叶胖达",
+          "ja": "ササゾー"
+        },
+        "formula_target_bp": 1875,
+        "old_child_v105": {
+          "id": "LongCat",
+          "dex": 162,
+          "bp": 1900,
+          "en": "Valentail",
+          "zh_hans": "喵璐璐",
+          "ja": "ニャルル"
+        },
+        "new_child_v11": {
+          "id": "ElecPanda",
+          "dex": 185,
+          "bp": 1020,
+          "en": "Grizzbolt",
+          "zh_hans": "暴电熊",
+          "ja": "エレパンダ"
+        },
+        "dt_combi_unique_row": "260"
+      },
+      {
+        "parent_a": {
+          "id": "RedArmorBird",
+          "dex": 104,
+          "bp": 1050,
+          "en": "Ragnahawk",
+          "zh_hans": "燧火鸟",
+          "ja": "イグニクス"
+        },
+        "parent_b": {
+          "id": "SnowPeafowl",
+          "dex": 114,
+          "bp": 860,
+          "en": "Frostplume",
+          "zh_hans": "白真雪雀",
+          "ja": "クジャンナ"
+        },
+        "formula_target_bp": 955,
+        "old_child_v105": {
+          "id": "SnakeGirl",
+          "dex": 178,
+          "bp": 970,
+          "en": "Venusa",
+          "zh_hans": "梅杜娜",
+          "ja": "メドゥーナ"
+        },
+        "new_child_v11": {
+          "id": "Horus",
+          "dex": 188,
+          "bp": 500,
+          "en": "Faleris",
+          "zh_hans": "荷鲁斯",
+          "ja": "ホルス"
+        },
+        "dt_combi_unique_row": "262"
+      },
+      {
+        "parent_a": {
+          "id": "GhostBeast",
+          "dex": 117,
+          "bp": 1710,
+          "en": "Maraith",
+          "zh_hans": "噬魂兽",
+          "ja": "ソルレイス"
+        },
+        "parent_b": {
+          "id": "WhiteShieldDragon",
+          "dex": 160,
+          "bp": 560,
+          "en": "Silvegis",
+          "zh_hans": "艾基鲁迦",
+          "ja": "アイギルガ"
+        },
+        "formula_target_bp": 1135,
+        "old_child_v105": {
+          "id": "MysteryMask",
+          "dex": 150,
+          "bp": 1140,
+          "en": "Omascul",
+          "zh_hans": "面惧",
+          "ja": "オーメン"
+        },
+        "new_child_v11": {
+          "id": "BlackGriffon",
+          "dex": 189,
+          "bp": 550,
+          "en": "Shadowbeak",
+          "zh_hans": "异构格里芬",
+          "ja": "ゼノグリフ"
+        },
+        "dt_combi_unique_row": "264"
+      },
+      {
+        "parent_a": {
+          "id": "SkyDragon",
+          "dex": 124,
+          "bp": 1210,
+          "en": "Quivern",
+          "zh_hans": "天羽龙",
+          "ja": "フェスキー"
+        },
+        "parent_b": {
+          "id": "BlueThunderHorse",
+          "dex": 161,
+          "bp": 420,
+          "en": "Azurmane",
+          "zh_hans": "驭雷马",
+          "ja": "オーマサンダ"
+        },
+        "formula_target_bp": 815,
+        "old_child_v105": {
+          "id": "SleeveRabbit",
+          "dex": 170,
+          "bp": 810,
+          "en": "Lapure",
+          "zh_hans": "兔绣袖",
+          "ja": "ネモフィ"
+        },
+        "new_child_v11": {
+          "id": "ThunderDragonMan",
+          "dex": 187,
+          "bp": 120,
+          "en": "Orserk",
+          "zh_hans": "波鲁杰克斯",
+          "ja": "ボルゼクス"
+        },
+        "dt_combi_unique_row": "263"
+      },
+      {
+        "parent_a": {
+          "id": "WhiteTiger",
+          "dex": 132,
+          "bp": 1040,
+          "en": "Cryolinx",
+          "zh_hans": "冰棘兽",
+          "ja": "ツンドラー"
+        },
+        "parent_b": {
+          "id": "SleeveRabbit",
+          "dex": 170,
+          "bp": 810,
+          "en": "Lapure",
+          "zh_hans": "兔绣袖",
+          "ja": "ネモフィ"
+        },
+        "formula_target_bp": 925,
+        "old_child_v105": {
+          "id": "LanternButler",
+          "dex": 180,
+          "bp": 890,
+          "en": "Loomen",
+          "zh_hans": "妖焰灯",
+          "ja": "ヴィランタン"
+        },
+        "new_child_v11": {
+          "id": "SnowTigerBeastman",
+          "dex": 191,
+          "bp": 50,
+          "en": "Bastigor",
+          "zh_hans": "霜牙王",
+          "ja": "ヒョウガオー"
+        },
+        "dt_combi_unique_row": "266"
+      },
+      {
+        "parent_a": {
+          "id": "GrimGirl",
+          "dex": 153,
+          "bp": 780,
+          "en": "Splatterina",
+          "zh_hans": "幽恋娜",
+          "ja": "ヤンデリナ"
+        },
+        "parent_b": {
+          "id": "MoonChild",
+          "dex": 181,
+          "bp": 1180,
+          "en": "Wistella",
+          "zh_hans": "缀夜星",
+          "ja": "ホシノコ"
+        },
+        "formula_target_bp": 980,
+        "old_child_v105": {
+          "id": "CandleGhost",
+          "dex": 135,
+          "bp": 980,
+          "en": "Sootseer",
+          "zh_hans": "恐炬灵",
+          "ja": "オドロクロ"
+        },
+        "new_child_v11": {
+          "id": "MoonQueen",
+          "dex": 190,
+          "bp": 360,
+          "en": "Selyne",
+          "zh_hans": "辉月伊",
+          "ja": "セレムーン"
+        },
+        "dt_combi_unique_row": "265"
+      },
+      {
+        "parent_a": {
+          "id": "GhostDragon",
+          "dex": 171,
+          "bp": 300,
+          "en": "Eidrolon",
+          "zh_hans": "灵曦龙",
+          "ja": "レイバーン"
+        },
+        "parent_b": {
+          "id": "LotusDragon",
+          "dex": 175,
+          "bp": 230,
+          "en": "Ophydia",
+          "zh_hans": "沁莲龙",
+          "ja": "ハナミズチ"
+        },
+        "formula_target_bp": 265,
+        "old_child_v105": {
+          "id": "WingGolem",
+          "dex": 159,
+          "bp": 260,
+          "en": "Knocklem",
+          "zh_hans": "泰锋",
+          "ja": "テラナイト"
+        },
+        "new_child_v11": {
+          "id": "BlueSkyDragon",
+          "dex": 192,
+          "bp": 40,
+          "en": "Shaolong",
+          "zh_hans": "霄龙",
+          "ja": "シャオロン"
+        },
+        "dt_combi_unique_row": "267"
+      }
+    ],
+    "v11_playable_pal_count": 301,
+    "v11_rank_candidates_count": 183,
+    "breeding_mechanics": {
+      "Combi_BossPalRate": 0.05,
+      "Combi_PassiveInheritNum": [
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "Combi_PassiveRandomAddNum": [
+        4.0,
+        3.0,
+        2.0,
+        1.0
+      ],
+      "Combi_TalentInheritNum": [
+        3.0,
+        2.0,
+        1.0
+      ]
+    }
+  },
+  "q2_tower_boss_pals_mechanism": {
+    "dual_mechanism_verified": true,
+    "breeding_farm_cross_species_unlocked": true,
+    "ignore_combi_still_true": true,
+    "overworld_worldtree_egg_pool_unlocked": true,
+    "worldtree_egg_spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+    "worldtree_egg_spawner_total_weight": 432.6,
+    "tower_boss_pals": [
+      {
+        "id": "ElecPanda",
+        "zukan_index": 185,
+        "names": {
+          "en": "Grizzbolt",
+          "zh_hans": "暴电熊",
+          "ja": "エレパンダ"
+        },
+        "combi_rank": 1020,
+        "combi_duplicate_priority": 102000,
+        "ignore_combi": true,
+        "rarity": 8,
+        "male_probability": 50,
+        "breeding_recipes": [
+          {
+            "row": "31",
+            "parent_a": "ElecPanda",
+            "parent_a_names": {
+              "en": "Grizzbolt",
+              "zh_hans": "暴电熊",
+              "ja": "エレパンダ"
+            },
+            "parent_b": "ElecPanda",
+            "parent_b_names": {
+              "en": "Grizzbolt",
+              "zh_hans": "暴电熊",
+              "ja": "エレパンダ"
+            },
+            "is_cross_species": false
+          },
+          {
+            "row": "260",
+            "parent_a": "ThunderBird",
+            "parent_a_names": {
+              "en": "Beakon",
+              "zh_hans": "迅雷鸟",
+              "ja": "ライバード"
+            },
+            "parent_b": "GrassPanda",
+            "parent_b_names": {
+              "en": "Mossanda",
+              "zh_hans": "叶胖达",
+              "ja": "ササゾー"
+            },
+            "is_cross_species": true
+          }
+        ],
+        "overworld_egg_spawners": [
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "ElecPanda",
+            "weight": 10.0,
+            "total_weight": 432.6,
+            "prob_pct": 2.3116
+          },
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "BOSS_ElecPanda",
+            "weight": 0.3,
+            "total_weight": 432.6,
+            "prob_pct": 0.0693
+          }
+        ],
+        "wild_spawners_count": 4,
+        "wild_spawners_sample": [
+          {
+            "spawner": "worldtree_9_01_2",
+            "spawn_id": "ElecPanda",
+            "lv_min": 70,
+            "lv_max": 72
+          },
+          {
+            "spawner": "worldtree_9_01_3",
+            "spawn_id": "ElecPanda",
+            "lv_min": 70,
+            "lv_max": 72
+          },
+          {
+            "spawner": "worldtree_9_55_07",
+            "spawn_id": "ElecPanda",
+            "lv_min": 80,
+            "lv_max": 80
+          },
+          {
+            "spawner": "sanctuary_1_forest_FBOSS_010",
+            "spawn_id": "BOSS_ElecPanda",
+            "lv_min": 30,
+            "lv_max": 30
+          }
+        ]
+      },
+      {
+        "id": "LilyQueen",
+        "zukan_index": 186,
+        "names": {
+          "en": "Lyleen",
+          "zh_hans": "百合女王",
+          "ja": "リリクイン"
+        },
+        "combi_rank": 240,
+        "combi_duplicate_priority": 24000,
+        "ignore_combi": true,
+        "rarity": 9,
+        "male_probability": 30,
+        "breeding_recipes": [
+          {
+            "row": "29",
+            "parent_a": "LilyQueen",
+            "parent_a_names": {
+              "en": "Lyleen",
+              "zh_hans": "百合女王",
+              "ja": "リリクイン"
+            },
+            "parent_b": "LilyQueen",
+            "parent_b_names": {
+              "en": "Lyleen",
+              "zh_hans": "百合女王",
+              "ja": "リリクイン"
+            },
+            "is_cross_species": false
+          },
+          {
+            "row": "261",
+            "parent_a": "FlowerDoll",
+            "parent_a_names": {
+              "en": "Petallia",
+              "zh_hans": "花丽娜",
+              "ja": "フラリーナ"
+            },
+            "parent_b": "LeafPrincess",
+            "parent_b_names": {
+              "en": "Lullu",
+              "zh_hans": "春彩娘",
+              "ja": "フワフラワ"
+            },
+            "is_cross_species": true
+          }
+        ],
+        "overworld_egg_spawners": [
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "LilyQueen",
+            "weight": 10.0,
+            "total_weight": 432.6,
+            "prob_pct": 2.3116
+          },
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "BOSS_LilyQueen",
+            "weight": 0.3,
+            "total_weight": 432.6,
+            "prob_pct": 0.0693
+          }
+        ],
+        "wild_spawners_count": 3,
+        "wild_spawners_sample": [
+          {
+            "spawner": "worldtree_9_10_4",
+            "spawn_id": "LilyQueen",
+            "lv_min": 75,
+            "lv_max": 77
+          },
+          {
+            "spawner": "worldtree_9_55_23",
+            "spawn_id": "LilyQueen",
+            "lv_min": 80,
+            "lv_max": 80
+          },
+          {
+            "spawner": "sakura_purple_D_080",
+            "spawn_id": "BOSS_LilyQueen",
+            "lv_min": 58,
+            "lv_max": 59
+          }
+        ]
+      },
+      {
+        "id": "ThunderDragonMan",
+        "zukan_index": 187,
+        "names": {
+          "en": "Orserk",
+          "zh_hans": "波鲁杰克斯",
+          "ja": "ボルゼクス"
+        },
+        "combi_rank": 120,
+        "combi_duplicate_priority": 12000,
+        "ignore_combi": true,
+        "rarity": 9,
+        "male_probability": 50,
+        "breeding_recipes": [
+          {
+            "row": "32",
+            "parent_a": "ThunderDragonMan",
+            "parent_a_names": {
+              "en": "Orserk",
+              "zh_hans": "波鲁杰克斯",
+              "ja": "ボルゼクス"
+            },
+            "parent_b": "ThunderDragonMan",
+            "parent_b_names": {
+              "en": "Orserk",
+              "zh_hans": "波鲁杰克斯",
+              "ja": "ボルゼクス"
+            },
+            "is_cross_species": false
+          },
+          {
+            "row": "263",
+            "parent_a": "SkyDragon",
+            "parent_a_names": {
+              "en": "Quivern",
+              "zh_hans": "天羽龙",
+              "ja": "フェスキー"
+            },
+            "parent_b": "BlueThunderHorse",
+            "parent_b_names": {
+              "en": "Azurmane",
+              "zh_hans": "驭雷马",
+              "ja": "オーマサンダ"
+            },
+            "is_cross_species": true
+          }
+        ],
+        "overworld_egg_spawners": [
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "ThunderDragonMan",
+            "weight": 10.0,
+            "total_weight": 432.6,
+            "prob_pct": 2.3116
+          },
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "BOSS_ThunderDragonMan",
+            "weight": 0.3,
+            "total_weight": 432.6,
+            "prob_pct": 0.0693
+          }
+        ],
+        "wild_spawners_count": 2,
+        "wild_spawners_sample": [
+          {
+            "spawner": "worldtree_9_03_3",
+            "spawn_id": "ThunderDragonMan",
+            "lv_min": 74,
+            "lv_max": 76
+          },
+          {
+            "spawner": "worldtree_9_55_32",
+            "spawn_id": "ThunderDragonMan",
+            "lv_min": 80,
+            "lv_max": 80
+          }
+        ]
+      },
+      {
+        "id": "Horus",
+        "zukan_index": 188,
+        "names": {
+          "en": "Faleris",
+          "zh_hans": "荷鲁斯",
+          "ja": "ホルス"
+        },
+        "combi_rank": 500,
+        "combi_duplicate_priority": 50000,
+        "ignore_combi": true,
+        "rarity": 9,
+        "male_probability": 50,
+        "breeding_recipes": [
+          {
+            "row": "30",
+            "parent_a": "Horus",
+            "parent_a_names": {
+              "en": "Faleris",
+              "zh_hans": "荷鲁斯",
+              "ja": "ホルス"
+            },
+            "parent_b": "Horus",
+            "parent_b_names": {
+              "en": "Faleris",
+              "zh_hans": "荷鲁斯",
+              "ja": "ホルス"
+            },
+            "is_cross_species": false
+          },
+          {
+            "row": "262",
+            "parent_a": "RedArmorBird",
+            "parent_a_names": {
+              "en": "Ragnahawk",
+              "zh_hans": "燧火鸟",
+              "ja": "イグニクス"
+            },
+            "parent_b": "SnowPeafowl",
+            "parent_b_names": {
+              "en": "Frostplume",
+              "zh_hans": "白真雪雀",
+              "ja": "クジャンナ"
+            },
+            "is_cross_species": true
+          }
+        ],
+        "overworld_egg_spawners": [
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "Horus",
+            "weight": 10.0,
+            "total_weight": 432.6,
+            "prob_pct": 2.3116
+          },
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "BOSS_Horus",
+            "weight": 0.3,
+            "total_weight": 432.6,
+            "prob_pct": 0.0693
+          }
+        ],
+        "wild_spawners_count": 2,
+        "wild_spawners_sample": [
+          {
+            "spawner": "worldtree_9_13_3",
+            "spawn_id": "Horus",
+            "lv_min": 76,
+            "lv_max": 78
+          },
+          {
+            "spawner": "worldtree_9_55_16",
+            "spawn_id": "Horus",
+            "lv_min": 80,
+            "lv_max": 80
+          }
+        ]
+      },
+      {
+        "id": "BlackGriffon",
+        "zukan_index": 189,
+        "names": {
+          "en": "Shadowbeak",
+          "zh_hans": "异构格里芬",
+          "ja": "ゼノグリフ"
+        },
+        "combi_rank": 550,
+        "combi_duplicate_priority": 55000,
+        "ignore_combi": true,
+        "rarity": 10,
+        "male_probability": 50,
+        "breeding_recipes": [
+          {
+            "row": "33",
+            "parent_a": "BlackGriffon",
+            "parent_a_names": {
+              "en": "Shadowbeak",
+              "zh_hans": "异构格里芬",
+              "ja": "ゼノグリフ"
+            },
+            "parent_b": "BlackGriffon",
+            "parent_b_names": {
+              "en": "Shadowbeak",
+              "zh_hans": "异构格里芬",
+              "ja": "ゼノグリフ"
+            },
+            "is_cross_species": false
+          },
+          {
+            "row": "264",
+            "parent_a": "GhostBeast",
+            "parent_a_names": {
+              "en": "Maraith",
+              "zh_hans": "噬魂兽",
+              "ja": "ソルレイス"
+            },
+            "parent_b": "WhiteShieldDragon",
+            "parent_b_names": {
+              "en": "Silvegis",
+              "zh_hans": "艾基鲁迦",
+              "ja": "アイギルガ"
+            },
+            "is_cross_species": true
+          }
+        ],
+        "overworld_egg_spawners": [],
+        "wild_spawners_count": 2,
+        "wild_spawners_sample": [
+          {
+            "spawner": "worldtree_9_55_19",
+            "spawn_id": "BlackGriffon",
+            "lv_min": 80,
+            "lv_max": 80
+          },
+          {
+            "spawner": "sanctuary_3_dessert_060",
+            "spawn_id": "BlackGriffon",
+            "lv_min": 50,
+            "lv_max": 55
+          }
+        ]
+      },
+      {
+        "id": "MoonQueen",
+        "zukan_index": 190,
+        "names": {
+          "en": "Selyne",
+          "zh_hans": "辉月伊",
+          "ja": "セレムーン"
+        },
+        "combi_rank": 360,
+        "combi_duplicate_priority": 36000,
+        "ignore_combi": true,
+        "rarity": 9,
+        "male_probability": 20,
+        "breeding_recipes": [
+          {
+            "row": "88",
+            "parent_a": "MoonQueen",
+            "parent_a_names": {
+              "en": "Selyne",
+              "zh_hans": "辉月伊",
+              "ja": "セレムーン"
+            },
+            "parent_b": "MoonQueen",
+            "parent_b_names": {
+              "en": "Selyne",
+              "zh_hans": "辉月伊",
+              "ja": "セレムーン"
+            },
+            "is_cross_species": false
+          },
+          {
+            "row": "265",
+            "parent_a": "MoonChild",
+            "parent_a_names": {
+              "en": "Wistella",
+              "zh_hans": "缀夜星",
+              "ja": "ホシノコ"
+            },
+            "parent_b": "GrimGirl",
+            "parent_b_names": {
+              "en": "Splatterina",
+              "zh_hans": "幽恋娜",
+              "ja": "ヤンデリナ"
+            },
+            "is_cross_species": true
+          }
+        ],
+        "overworld_egg_spawners": [
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "MoonQueen",
+            "weight": 10.0,
+            "total_weight": 432.6,
+            "prob_pct": 2.3116
+          },
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "BOSS_MoonQueen",
+            "weight": 0.3,
+            "total_weight": 432.6,
+            "prob_pct": 0.0693
+          }
+        ],
+        "wild_spawners_count": 2,
+        "wild_spawners_sample": [
+          {
+            "spawner": "worldtree_9_11_4",
+            "spawn_id": "MoonQueen",
+            "lv_min": 76,
+            "lv_max": 78
+          },
+          {
+            "spawner": "worldtree_9_55_38",
+            "spawn_id": "MoonQueen",
+            "lv_min": 80,
+            "lv_max": 80
+          }
+        ]
+      },
+      {
+        "id": "SnowTigerBeastman",
+        "zukan_index": 191,
+        "names": {
+          "en": "Bastigor",
+          "zh_hans": "霜牙王",
+          "ja": "ヒョウガオー"
+        },
+        "combi_rank": 50,
+        "combi_duplicate_priority": 5000,
+        "ignore_combi": true,
+        "rarity": 8,
+        "male_probability": 60,
+        "breeding_recipes": [
+          {
+            "row": "92",
+            "parent_a": "SnowTigerBeastman",
+            "parent_a_names": {
+              "en": "Bastigor",
+              "zh_hans": "霜牙王",
+              "ja": "ヒョウガオー"
+            },
+            "parent_b": "SnowTigerBeastman",
+            "parent_b_names": {
+              "en": "Bastigor",
+              "zh_hans": "霜牙王",
+              "ja": "ヒョウガオー"
+            },
+            "is_cross_species": false
+          },
+          {
+            "row": "266",
+            "parent_a": "SleeveRabbit",
+            "parent_a_names": {
+              "en": "Lapure",
+              "zh_hans": "兔绣袖",
+              "ja": "ネモフィ"
+            },
+            "parent_b": "WhiteTiger",
+            "parent_b_names": {
+              "en": "Cryolinx",
+              "zh_hans": "冰棘兽",
+              "ja": "ツンドラー"
+            },
+            "is_cross_species": true
+          }
+        ],
+        "overworld_egg_spawners": [
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "SnowTigerBeastman",
+            "weight": 10.0,
+            "total_weight": 432.6,
+            "prob_pct": 2.3116
+          },
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "BOSS_SnowTigerBeastman",
+            "weight": 0.3,
+            "total_weight": 432.6,
+            "prob_pct": 0.0693
+          }
+        ],
+        "wild_spawners_count": 2,
+        "wild_spawners_sample": [
+          {
+            "spawner": "worldtree_9_07_1",
+            "spawn_id": "SnowTigerBeastman",
+            "lv_min": 75,
+            "lv_max": 77
+          },
+          {
+            "spawner": "worldtree_9_55_42",
+            "spawn_id": "SnowTigerBeastman",
+            "lv_min": 80,
+            "lv_max": 80
+          }
+        ]
+      },
+      {
+        "id": "BlueSkyDragon",
+        "zukan_index": 192,
+        "names": {
+          "en": "Shaolong",
+          "zh_hans": "霄龙",
+          "ja": "シャオロン"
+        },
+        "combi_rank": 40,
+        "combi_duplicate_priority": 4000,
+        "ignore_combi": true,
+        "rarity": 9,
+        "male_probability": 50,
+        "breeding_recipes": [
+          {
+            "row": "257",
+            "parent_a": "BlueSkyDragon",
+            "parent_a_names": {
+              "en": "Shaolong",
+              "zh_hans": "霄龙",
+              "ja": "シャオロン"
+            },
+            "parent_b": "BlueSkyDragon",
+            "parent_b_names": {
+              "en": "Shaolong",
+              "zh_hans": "霄龙",
+              "ja": "シャオロン"
+            },
+            "is_cross_species": false
+          },
+          {
+            "row": "267",
+            "parent_a": "LotusDragon",
+            "parent_a_names": {
+              "en": "Ophydia",
+              "zh_hans": "沁莲龙",
+              "ja": "ハナミズチ"
+            },
+            "parent_b": "GhostDragon",
+            "parent_b_names": {
+              "en": "Eidrolon",
+              "zh_hans": "灵曦龙",
+              "ja": "レイバーン"
+            },
+            "is_cross_species": true
+          }
+        ],
+        "overworld_egg_spawners": [
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "BlueSkyDragon",
+            "weight": 10.0,
+            "total_weight": 432.6,
+            "prob_pct": 2.3116
+          },
+          {
+            "spawner": "bp_palmapobjectspawner_palegg_worldtree_grade_01",
+            "spawn_id": "BOSS_BlueSkyDragon",
+            "weight": 0.3,
+            "total_weight": 432.6,
+            "prob_pct": 0.0693
+          }
+        ],
+        "wild_spawners_count": 1,
+        "wild_spawners_sample": [
+          {
+            "spawner": "worldtree_9_09_3",
+            "spawn_id": "BlueSkyDragon",
+            "lv_min": 76,
+            "lv_max": 78
+          }
+        ]
+      }
+    ]
+  },
+  "q3_new_pals_and_astralym": {
+    "new_playable_pals_count": 2,
+    "new_playable_pals": [
+      {
+        "id": "WorldTreeDragon",
+        "names": {
+          "en": "Astralym",
+          "zh_hans": "枯星龙",
+          "ja": "ゼロヴァース"
+        },
+        "zukan_index": 204,
+        "zukan_suffix": "",
+        "element_1": "None",
+        "element_2": "None",
+        "rarity": 10,
+        "size": "XL",
+        "combi_rank": 10,
+        "combi_duplicate_priority": 1000,
+        "ignore_combi": true,
+        "male_probability": 50,
+        "nocturnal": false,
+        "food_amount": 0,
+        "max_full_stomach": 600,
+        "stats": {
+          "hp": 200,
+          "shot_attack": 200,
+          "melee_attack": 100,
+          "defense": 200,
+          "craft_speed": 100,
+          "walk_speed": 400,
+          "run_speed": 800,
+          "ride_sprint_speed": -1,
+          "transport_speed": -1,
+          "swim_speed": 800,
+          "stamina": 100
+        },
+        "work_suitability": {},
+        "guaranteed_passives": [],
+        "price": 10000
+      },
+      {
+        "id": "ChickenPal_Gold",
+        "names": {
+          "en": "Chikipi",
+          "zh_hans": "皮皮鸡",
+          "ja": "タマコッコ"
+        },
+        "zukan_index": 3,
+        "zukan_suffix": "",
+        "element_1": "Normal",
+        "element_2": "None",
+        "rarity": 1,
+        "size": "XS",
+        "combi_rank": 3080,
+        "combi_duplicate_priority": 308000,
+        "ignore_combi": true,
+        "male_probability": 50,
+        "nocturnal": false,
+        "food_amount": 1,
+        "max_full_stomach": 100,
+        "stats": {
+          "hp": 60,
+          "shot_attack": 60,
+          "melee_attack": 70,
+          "defense": 60,
+          "craft_speed": 100,
+          "walk_speed": 50,
+          "run_speed": 375,
+          "ride_sprint_speed": 550,
+          "transport_speed": 212,
+          "swim_speed": 50,
+          "stamina": 100
+        },
+        "work_suitability": {
+          "Farming": 1
+        },
+        "guaranteed_passives": [],
+        "price": 24987508
+      }
+    ],
+    "astralym_ally_variant": {
+      "id": "BOSS_WorldTreeDragon_otomo",
+      "zukan_index": -1,
+      "is_boss": true,
+      "male_probability": -1,
+      "hp": 180,
+      "shot_attack": 160,
+      "melee_attack": 100,
+      "defense": 160,
+      "walk_speed": 400,
+      "run_speed": 2000,
+      "ride_sprint_speed": 3000,
+      "transport_speed": 1000,
+      "swim_speed": 1500,
+      "max_full_stomach": 100,
+      "food_amount": 0,
+      "guaranteed_passives": [
+        "WorldTreeDragon"
+      ],
+      "partner_skill": {
+        "DevName": "WorldTreeDragon_変身",
+        "EffectTime": 30.0,
+        "CoolDownTime": 120.0,
+        "ExecCost": 0.0,
+        "IdleCost": 1.0,
+        "CanThrowPal": true,
+        "CanChangeWeapon": false,
+        "IsToggleKey": false,
+        "TriggerType": "EPalPartnerSkillTriggerType::PlayerTrigger"
+      },
+      "partner_skill_param": {
+        "RestrictionItems": [],
+        "ActiveSkill": {
+          "SkillName": "WorldTreeDragon_FormChange",
+          "WazaID": "EPalWazaID::WorldTreeDragon_PartnerSkill",
+          "bIdlelCostDecreaseEveryFrame": true,
+          "bIsExecSkillContinuation": false,
+          "bIsOneShotRideAction": true,
+          "bCanExecuteAdvanceAbort": true,
+          "AdvanceAbortMinimalProcTime": 4.0,
+          "ActiveSkill_MainValue_Overview_EditorOnly": "None",
+          "IsRidingActiveSkillNotWeapon": false,
+          "RidingActiveSkillNotWeaponCondition": "EPalRidingActiveSkillNotWeaponCondition::None",
+          "bIsToggleRidingActiveSkillNotWeapon": false,
+          "ActiveSkill_MainValueByRank": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0
+          ],
+          "ActiveSkill_OverWriteCoolTimeByRank": [],
+          "ActiveSkill_OverWriteEffectTimeByRank": []
+        },
+        "PassiveSkills": [],
+        "TextReferencePassiveSkills": [
+          {
+            "PassiveSkillIds": [
+              {
+                "Key": "Status_ACC_up1_WorldTreeDragon"
+              }
+            ]
+          },
+          {
+            "PassiveSkillIds": [
+              {
+                "Key": "Status_ACC_up2_WorldTreeDragon"
+              }
+            ]
+          },
+          {
+            "PassiveSkillIds": [
+              {
+                "Key": "Status_ACC_up3_WorldTreeDragon"
+              }
+            ]
+          },
+          {
+            "PassiveSkillIds": [
+              {
+                "Key": "Status_ACC_up4_WorldTreeDragon"
+              }
+            ]
+          },
+          {
+            "PassiveSkillIds": [
+              {
+                "Key": "Status_ACC_up5_WorldTreeDragon"
+              }
+            ]
+          }
+        ],
+        "bIsFunnelPal_ForUI": false,
+        "bHasBaseCampEffect_ForUI": false,
+        "bIsRideable_ForUI": true
+      },
+      "learnset_dt_waza_master_level": [
+        {
+          "level": 1,
+          "waza_id": "Unique_WorldTreeDragon_PaldiumShot",
+          "names": {
+            "en": "Earthgrazer",
+            "zh_hans": "掠地流星",
+            "ja": "アースグレイザー"
+          },
+          "element": "None",
+          "power": 400,
+          "cooldown_s": 5.0,
+          "ignore_random_inherit": true
+        },
+        {
+          "level": 7,
+          "waza_id": "Unique_WorldTreeDragon_PaldiumRain",
+          "names": {
+            "en": "Cascade Shower",
+            "zh_hans": "簇射星雨",
+            "ja": "カスケードシャワー"
+          },
+          "element": "None",
+          "power": 500,
+          "cooldown_s": 5.0,
+          "ignore_random_inherit": true
+        },
+        {
+          "level": 15,
+          "waza_id": "Unique_WorldTreeDragon_PaldiumCannon",
+          "names": {
+            "en": "Hyper Blazar",
+            "zh_hans": "耀变喷流",
+            "ja": "ハイパーブレーザー"
+          },
+          "element": "None",
+          "power": 700,
+          "cooldown_s": 20.0,
+          "ignore_random_inherit": true
+        },
+        {
+          "level": 22,
+          "waza_id": "DragonMeteor",
+          "names": {
+            "en": "Dragon Meteor",
+            "zh_hans": "龙彗星",
+            "ja": "ドラゴンメテオ"
+          },
+          "element": "Dragon",
+          "power": 600,
+          "cooldown_s": 30.0,
+          "ignore_random_inherit": false
+        },
+        {
+          "level": 30,
+          "waza_id": "RockBeat",
+          "names": {
+            "en": "Rocky Impact",
+            "zh_hans": "震岩",
+            "ja": "ストーンビート"
+          },
+          "element": "Earth",
+          "power": 600,
+          "cooldown_s": 30.0,
+          "ignore_random_inherit": false
+        },
+        {
+          "level": 40,
+          "waza_id": "HolyBlast",
+          "names": {
+            "en": "Holy Burst",
+            "zh_hans": "光击阵",
+            "ja": "ホーリーバースト"
+          },
+          "element": "Normal",
+          "power": 700,
+          "cooldown_s": 30.0,
+          "ignore_random_inherit": false
+        },
+        {
+          "level": 50,
+          "waza_id": "CommetRain",
+          "names": {
+            "en": "Meteorain",
+            "zh_hans": "陨星雨",
+            "ja": "メテオレイン"
+          },
+          "element": "Dragon",
+          "power": 700,
+          "cooldown_s": 30.0,
+          "ignore_random_inherit": false
+        },
+        {
+          "level": 70,
+          "waza_id": "Psychokinesis",
+          "names": {
+            "en": "Psycho Gravity",
+            "zh_hans": "念动引力",
+            "ja": "サイコグラビティ"
+          },
+          "element": "Dark",
+          "power": 700,
+          "cooldown_s": 30.0,
+          "ignore_random_inherit": true
+        }
+      ],
+      "egg_item": {
+        "id": "PalEgg_WorldTreeDragon_01",
+        "names": {
+          "en": "Astralym Egg",
+          "zh_hans": "枯星龙蛋",
+          "ja": "ゼロヴァースのタマゴ"
+        },
+        "rarity": 4
+      },
+      "repeatable_quest_exchange": {
+        "initial_quest_id": "Sub_BossCapture_WorldTreeDragon",
+        "repeatable_quest_id": "Sub_BossRejoin_WorldTreeDragon",
+        "require_item_id": "WorldTreeIngot",
+        "require_item_names": {
+          "en": "Paloxite Ingot",
+          "zh_hans": "帕鲁树晶锭",
+          "ja": "パルキサイトインゴット"
+        },
+        "require_count": 100,
+        "reward_egg_item_id": "PalEgg_WorldTreeDragon_01",
+        "reward_spawn_id": "BOSS_WorldTreeDragon_otomo"
+      }
+    },
+    "chickenpal_gold_extra": {
+      "egg_drop": {
+        "item_id": "Egg_Gold",
+        "names": {
+          "en": "Golden Egg",
+          "zh_hans": "金蛋",
+          "ja": "金の卵"
+        },
+        "price": 10000000,
+        "rate_pct": 100.0
+      },
+      "special_mutation_candidate": [
+        {
+          "CharacterID": {
+            "Key": "ChickenPal_Gold"
+          },
+          "Weight": 5
+        }
+      ]
+    }
+  },
+  "q4_radiant_egg_ancient_hatchery_and_cakes": {
+    "mutation_game_settings": {
+      "Combi_SpecialMutationRate": 0.6,
+      "Combi_SpecialMutationExtraCandidates": [
+        {
+          "CharacterID": {
+            "Key": "ChickenPal_Gold"
+          },
+          "Weight": 5
+        }
+      ],
+      "PalEggMapObjectId_Mutation": "PalEgg_MutationPal",
+      "PalEggMapObjectId_WorldTree": "PalEgg_WorldTree"
+    },
+    "radiant_mutated_egg_items": [
+      {
+        "id": "PalEgg_SpecialMutationPal_01",
+        "names": {
+          "en": "Radiant Mutated Egg",
+          "zh_hans": "闪耀的突变帕鲁蛋",
+          "ja": "輝く突然変異タマゴ"
+        },
+        "rarity": 0
+      },
+      {
+        "id": "PalEgg_SpecialMutationPal_02",
+        "names": {
+          "en": "Radiant Mutated Egg",
+          "zh_hans": "闪耀的突变帕鲁蛋",
+          "ja": "輝く突然変異タマゴ"
+        },
+        "rarity": 1
+      },
+      {
+        "id": "PalEgg_SpecialMutationPal_03",
+        "names": {
+          "en": "Large Radiant Mutated Egg",
+          "zh_hans": "闪耀的大突变帕鲁蛋",
+          "ja": "輝く突然変異デカタマゴ"
+        },
+        "rarity": 2
+      },
+      {
+        "id": "PalEgg_SpecialMutationPal_04",
+        "names": {
+          "en": "Large Radiant Mutated Egg",
+          "zh_hans": "闪耀的大突变帕鲁蛋",
+          "ja": "輝く突然変異デカタマゴ"
+        },
+        "rarity": 3
+      },
+      {
+        "id": "PalEgg_SpecialMutationPal_05",
+        "names": {
+          "en": "Huge Radiant Mutated Egg",
+          "zh_hans": "闪耀的巨大突变帕鲁蛋",
+          "ja": "輝く突然変異キョダイタマゴ"
+        },
+        "rarity": 4
+      }
+    ],
+    "cakes_and_worldtree_ingot": [
+      {
+        "id": "Cake",
+        "names": {
+          "en": "Cake",
+          "zh_hans": "蛋糕",
+          "ja": "ケーキ"
+        },
+        "rarity": 0,
+        "price": 6300,
+        "product_count": 1,
+        "work_amount": 200000.0,
+        "tech_unlock_level": null,
+        "tech_cost": null,
+        "materials": [
+          {
+            "item_id": "Flour",
+            "names": {
+              "en": "Flour",
+              "zh_hans": "面粉",
+              "ja": "小麦粉"
+            },
+            "count": 5
+          },
+          {
+            "item_id": "Berries",
+            "names": {
+              "en": "Red Berries",
+              "zh_hans": "红色野莓",
+              "ja": "赤いベリー"
+            },
+            "count": 8
+          },
+          {
+            "item_id": "Milk",
+            "names": {
+              "en": "Milk",
+              "zh_hans": "牛奶",
+              "ja": "ミルク"
+            },
+            "count": 7
+          },
+          {
+            "item_id": "Egg",
+            "names": {
+              "en": "Egg",
+              "zh_hans": "蛋",
+              "ja": "卵"
+            },
+            "count": 8
+          },
+          {
+            "item_id": "Honey",
+            "names": {
+              "en": "Honey",
+              "zh_hans": "蜂蜜",
+              "ja": "ハチミツ"
+            },
+            "count": 2
+          }
+        ],
+        "da_breeding_item_effect": null
+      },
+      {
+        "id": "Cake02",
+        "names": {
+          "en": "Mushroom Cake",
+          "zh_hans": "蘑菇蛋糕",
+          "ja": "キノコケーキ"
+        },
+        "rarity": 1,
+        "price": 7740,
+        "product_count": 1,
+        "work_amount": 200000.0,
+        "tech_unlock_level": 30,
+        "tech_cost": 4,
+        "materials": [
+          {
+            "item_id": "Flour",
+            "names": {
+              "en": "Flour",
+              "zh_hans": "面粉",
+              "ja": "小麦粉"
+            },
+            "count": 5
+          },
+          {
+            "item_id": "Mushroom",
+            "names": {
+              "en": "Mushroom",
+              "zh_hans": "蘑菇",
+              "ja": "キノコ"
+            },
+            "count": 5
+          },
+          {
+            "item_id": "CaveMushroom",
+            "names": {
+              "en": "Cavern Mushroom",
+              "zh_hans": "洞穴蘑菇",
+              "ja": "洞窟キノコ"
+            },
+            "count": 3
+          },
+          {
+            "item_id": "Egg",
+            "names": {
+              "en": "Egg",
+              "zh_hans": "蛋",
+              "ja": "卵"
+            },
+            "count": 8
+          },
+          {
+            "item_id": "Honey",
+            "names": {
+              "en": "Honey",
+              "zh_hans": "蜂蜜",
+              "ja": "ハチミツ"
+            },
+            "count": 2
+          }
+        ],
+        "da_breeding_item_effect": {
+          "TalentBonusMin": 1,
+          "TalentBonusMax": 5,
+          "MutationRateBonusPercent": 0.0,
+          "CombiRankBonus": 0,
+          "BreedCount": 1,
+          "bInheritAllActiveSkills": false,
+          "PassiveInheritCountOverride": 0
+        }
+      },
+      {
+        "id": "Cake03",
+        "names": {
+          "en": "Vegetable Cake",
+          "zh_hans": "蔬菜蛋糕",
+          "ja": "野菜ケーキ"
+        },
+        "rarity": 2,
+        "price": 7200,
+        "product_count": 1,
+        "work_amount": 300000.0,
+        "tech_unlock_level": 47,
+        "tech_cost": 4,
+        "materials": [
+          {
+            "item_id": "Flour",
+            "names": {
+              "en": "Flour",
+              "zh_hans": "面粉",
+              "ja": "小麦粉"
+            },
+            "count": 8
+          },
+          {
+            "item_id": "Tomato",
+            "names": {
+              "en": "Tomato",
+              "zh_hans": "番茄",
+              "ja": "トマト"
+            },
+            "count": 8
+          },
+          {
+            "item_id": "Lettuce",
+            "names": {
+              "en": "Lettuce",
+              "zh_hans": "生菜",
+              "ja": "レタス"
+            },
+            "count": 7
+          },
+          {
+            "item_id": "Egg",
+            "names": {
+              "en": "Egg",
+              "zh_hans": "蛋",
+              "ja": "卵"
+            },
+            "count": 8
+          },
+          {
+            "item_id": "Honey",
+            "names": {
+              "en": "Honey",
+              "zh_hans": "蜂蜜",
+              "ja": "ハチミツ"
+            },
+            "count": 4
+          }
+        ],
+        "da_breeding_item_effect": {
+          "TalentBonusMin": 0,
+          "TalentBonusMax": 0,
+          "MutationRateBonusPercent": 0.0,
+          "CombiRankBonus": 0,
+          "BreedCount": 2,
+          "bInheritAllActiveSkills": false,
+          "PassiveInheritCountOverride": 0
+        }
+      },
+      {
+        "id": "Cake04",
+        "names": {
+          "en": "Extravagant Vegetable Cake",
+          "zh_hans": "豪华蔬菜蛋糕",
+          "ja": "豪華野菜ケーキ"
+        },
+        "rarity": 3,
+        "price": 9360,
+        "product_count": 1,
+        "work_amount": 500000.0,
+        "tech_unlock_level": 60,
+        "tech_cost": 4,
+        "materials": [
+          {
+            "item_id": "Flour",
+            "names": {
+              "en": "Flour",
+              "zh_hans": "面粉",
+              "ja": "小麦粉"
+            },
+            "count": 12
+          },
+          {
+            "item_id": "Sweet",
+            "names": {
+              "en": "Cotton Candy",
+              "zh_hans": "棉花糖",
+              "ja": "わたあめ"
+            },
+            "count": 8
+          },
+          {
+            "item_id": "Potato",
+            "names": {
+              "en": "Potato",
+              "zh_hans": "土豆",
+              "ja": "じゃがいも"
+            },
+            "count": 10
+          },
+          {
+            "item_id": "Onion",
+            "names": {
+              "en": "Onion",
+              "zh_hans": "洋葱",
+              "ja": "たまねぎ"
+            },
+            "count": 6
+          },
+          {
+            "item_id": "Carrot",
+            "names": {
+              "en": "Carrot",
+              "zh_hans": "胡萝卜",
+              "ja": "にんじん"
+            },
+            "count": 8
+          }
+        ],
+        "da_breeding_item_effect": {
+          "TalentBonusMin": 1,
+          "TalentBonusMax": 5,
+          "MutationRateBonusPercent": 2.0,
+          "CombiRankBonus": 0,
+          "BreedCount": 1,
+          "bInheritAllActiveSkills": false,
+          "PassiveInheritCountOverride": 0
+        }
+      },
+      {
+        "id": "Cake05",
+        "names": {
+          "en": "Special Cake",
+          "zh_hans": "特制蛋糕",
+          "ja": "スペシャルケーキ"
+        },
+        "rarity": 4,
+        "price": 20400,
+        "product_count": 1,
+        "work_amount": 600000.0,
+        "tech_unlock_level": 74,
+        "tech_cost": 4,
+        "materials": [
+          {
+            "item_id": "Flour",
+            "names": {
+              "en": "Flour",
+              "zh_hans": "面粉",
+              "ja": "小麦粉"
+            },
+            "count": 20
+          },
+          {
+            "item_id": "Sweet_Caramel",
+            "names": {
+              "en": "Caramel Cotton Candy",
+              "zh_hans": "焦糖棉花糖",
+              "ja": "キャラメルわたあめ"
+            },
+            "count": 8
+          },
+          {
+            "item_id": "Milk",
+            "names": {
+              "en": "Milk",
+              "zh_hans": "牛奶",
+              "ja": "ミルク"
+            },
+            "count": 15
+          },
+          {
+            "item_id": "Egg",
+            "names": {
+              "en": "Egg",
+              "zh_hans": "蛋",
+              "ja": "卵"
+            },
+            "count": 15
+          },
+          {
+            "item_id": "Meat_GrassMammoth",
+            "names": {
+              "en": "Mammorest Meat",
+              "zh_hans": "森猛犸的巨兽肉",
+              "ja": "グランモスの巨獣肉"
+            },
+            "count": 2
+          }
+        ],
+        "da_breeding_item_effect": {
+          "TalentBonusMin": 0,
+          "TalentBonusMax": 0,
+          "MutationRateBonusPercent": 0.0,
+          "CombiRankBonus": 0,
+          "BreedCount": 1,
+          "bInheritAllActiveSkills": true,
+          "PassiveInheritCountOverride": 4
+        }
+      },
+      {
+        "id": "WorldTreeIngot",
+        "names": {
+          "en": "Paloxite Ingot",
+          "zh_hans": "帕鲁树晶锭",
+          "ja": "パルキサイトインゴット"
+        },
+        "rarity": 0,
+        "price": 16200,
+        "product_count": 1,
+        "work_amount": 1000000.0,
+        "tech_unlock_level": 74,
+        "tech_cost": 4,
+        "materials": [
+          {
+            "item_id": "SkyIslandOre",
+            "names": {
+              "en": "Soralite",
+              "zh_hans": "烈阳金属",
+              "ja": "ソルライト"
+            },
+            "count": 1
+          },
+          {
+            "item_id": "WorldTreeOre",
+            "names": {
+              "en": "Paloxite",
+              "zh_hans": "帕鲁树晶矿",
+              "ja": "パルキサイト"
+            },
+            "count": 2
+          },
+          {
+            "item_id": "WorldTreeHolyWater",
+            "names": {
+              "en": "World Tree Holy Water",
+              "zh_hans": "世界树圣水",
+              "ja": "世界樹の聖水"
+            },
+            "count": 1
+          }
+        ],
+        "da_breeding_item_effect": null
+      }
+    ],
+    "hatcheries_and_breeding_structures": [
+      {
+        "id": "HatchingPalEgg",
+        "names": {
+          "en": "Egg Incubator",
+          "zh_hans": "帕鲁蛋孵化器",
+          "ja": "タマゴ孵化器"
+        },
+        "tech_level_cap": 10,
+        "tech_cost": 1,
+        "is_boss_tech": true,
+        "require_defeat_tower_boss": "GrassBoss",
+        "required_build_work": 5000.0,
+        "required_energy_type": "None",
+        "consume_energy_speed": 0.0,
+        "auto_work_amount_by_sec": 1.0,
+        "breed_required_real_time": null,
+        "target_item_ids": null,
+        "materials": [
+          {
+            "item_id": "Pal_crystal_S",
+            "names": {
+              "en": "Paldium Fragment",
+              "zh_hans": "帕鲁矿碎块",
+              "ja": "パルジウムの欠片"
+            },
+            "count": 10
+          },
+          {
+            "item_id": "Cloth",
+            "names": {
+              "en": "Cloth",
+              "zh_hans": "布",
+              "ja": "布"
+            },
+            "count": 5
+          },
+          {
+            "item_id": "Stone",
+            "names": {
+              "en": "Stone",
+              "zh_hans": "石头",
+              "ja": "石"
+            },
+            "count": 30
+          },
+          {
+            "item_id": "PalCrystal_Ex",
+            "names": {
+              "en": "Ancient Civilization Parts",
+              "zh_hans": "古代文明部件",
+              "ja": "古代文明の部品"
+            },
+            "count": 2
+          }
+        ]
+      },
+      {
+        "id": "ElectricHatchingPalEgg",
+        "names": {
+          "en": "Electric Egg Incubator",
+          "zh_hans": "电能帕鲁蛋孵化器",
+          "ja": "電動タマゴ孵化器"
+        },
+        "tech_level_cap": 36,
+        "tech_cost": 5,
+        "is_boss_tech": true,
+        "require_defeat_tower_boss": "DesertBoss",
+        "required_build_work": 5000.0,
+        "required_energy_type": "Electric",
+        "consume_energy_speed": 200.0,
+        "auto_work_amount_by_sec": 1.5,
+        "breed_required_real_time": null,
+        "target_item_ids": null,
+        "materials": [
+          {
+            "item_id": "IronIngot",
+            "names": {
+              "en": "Refined Ingot",
+              "zh_hans": "精炼金属锭",
+              "ja": "精錬金属インゴット"
+            },
+            "count": 50
+          },
+          {
+            "item_id": "MachineParts2",
+            "names": {
+              "en": "Circuit Board",
+              "zh_hans": "电路板",
+              "ja": "電子基板"
+            },
+            "count": 15
+          },
+          {
+            "item_id": "PalCrystal_Ex",
+            "names": {
+              "en": "Ancient Civilization Parts",
+              "zh_hans": "古代文明部件",
+              "ja": "古代文明の部品"
+            },
+            "count": 5
+          },
+          {
+            "item_id": "AncientParts2",
+            "names": {
+              "en": "Ancient Civilization Core",
+              "zh_hans": "古代文明核心",
+              "ja": "古代文明のコア"
+            },
+            "count": 2
+          }
+        ]
+      },
+      {
+        "id": "MultiHatchingPalEgg",
+        "names": {
+          "en": "Large Incubator",
+          "zh_hans": "大型帕鲁蛋孵化器",
+          "ja": "大型タマゴ孵化器"
+        },
+        "tech_level_cap": 48,
+        "tech_cost": 5,
+        "is_boss_tech": true,
+        "require_defeat_tower_boss": "SnowBoss",
+        "required_build_work": 5000.0,
+        "required_energy_type": "None",
+        "consume_energy_speed": 0.0,
+        "auto_work_amount_by_sec": 1.0,
+        "breed_required_real_time": null,
+        "target_item_ids": null,
+        "materials": [
+          {
+            "item_id": "StealIngot",
+            "names": {
+              "en": "Pal Metal Ingot",
+              "zh_hans": "帕鲁金属锭",
+              "ja": "パルメタルインゴット"
+            },
+            "count": 50
+          },
+          {
+            "item_id": "Cloth2",
+            "names": {
+              "en": "High Quality Cloth",
+              "zh_hans": "优质的布",
+              "ja": "上質な布"
+            },
+            "count": 20
+          },
+          {
+            "item_id": "PalCrystal_Ex",
+            "names": {
+              "en": "Ancient Civilization Parts",
+              "zh_hans": "古代文明部件",
+              "ja": "古代文明の部品"
+            },
+            "count": 20
+          },
+          {
+            "item_id": "AncientParts2",
+            "names": {
+              "en": "Ancient Civilization Core",
+              "zh_hans": "古代文明核心",
+              "ja": "古代文明のコア"
+            },
+            "count": 4
+          }
+        ]
+      },
+      {
+        "id": "MultiElectricHatchingPalEgg",
+        "names": {
+          "en": "Large-Scale Electric Egg Incubator",
+          "zh_hans": "大型电能帕鲁蛋孵化器",
+          "ja": "大型電動タマゴ孵化器"
+        },
+        "tech_level_cap": 58,
+        "tech_cost": 5,
+        "is_boss_tech": true,
+        "require_defeat_tower_boss": "VikingBoss",
+        "required_build_work": 5000.0,
+        "required_energy_type": "Electric",
+        "consume_energy_speed": 800.0,
+        "auto_work_amount_by_sec": 2.0,
+        "breed_required_real_time": null,
+        "target_item_ids": null,
+        "materials": [
+          {
+            "item_id": "StainlessSteel",
+            "names": {
+              "en": "Hexolite",
+              "zh_hans": "六棱晶锭",
+              "ja": "ヘクソライト"
+            },
+            "count": 100
+          },
+          {
+            "item_id": "MachineParts2",
+            "names": {
+              "en": "Circuit Board",
+              "zh_hans": "电路板",
+              "ja": "電子基板"
+            },
+            "count": 50
+          },
+          {
+            "item_id": "PalCrystal_Ex",
+            "names": {
+              "en": "Ancient Civilization Parts",
+              "zh_hans": "古代文明部件",
+              "ja": "古代文明の部品"
+            },
+            "count": 30
+          },
+          {
+            "item_id": "AncientParts2",
+            "names": {
+              "en": "Ancient Civilization Core",
+              "zh_hans": "古代文明核心",
+              "ja": "古代文明のコア"
+            },
+            "count": 20
+          }
+        ]
+      },
+      {
+        "id": "MultiElectricHatchingPalEggWithBreed",
+        "names": {
+          "en": "Ancient Hatchery",
+          "zh_hans": "古代文明配种器",
+          "ja": "古代文明の配合器"
+        },
+        "tech_level_cap": 76,
+        "tech_cost": 8,
+        "is_boss_tech": true,
+        "require_defeat_tower_boss": "None",
+        "required_build_work": 1000000.0,
+        "required_energy_type": "Electric",
+        "consume_energy_speed": 1200.0,
+        "auto_work_amount_by_sec": 1200.0,
+        "breed_required_real_time": 10.0,
+        "target_item_ids": [
+          "Cake",
+          "Cake02",
+          "Cake03",
+          "Cake04",
+          "Cake05"
+        ],
+        "materials": [
+          {
+            "item_id": "WorldTreeIngot",
+            "names": {
+              "en": "Paloxite Ingot",
+              "zh_hans": "帕鲁树晶锭",
+              "ja": "パルキサイトインゴット"
+            },
+            "count": 100
+          },
+          {
+            "item_id": "AIcore",
+            "names": {
+              "en": "AI Core",
+              "zh_hans": "AI核心",
+              "ja": "AIコア"
+            },
+            "count": 50
+          },
+          {
+            "item_id": "PalCrystal_Ex",
+            "names": {
+              "en": "Ancient Civilization Parts",
+              "zh_hans": "古代文明部件",
+              "ja": "古代文明の部品"
+            },
+            "count": 30
+          },
+          {
+            "item_id": "AncientParts2",
+            "names": {
+              "en": "Ancient Civilization Core",
+              "zh_hans": "古代文明核心",
+              "ja": "古代文明のコア"
+            },
+            "count": 20
+          }
+        ]
+      },
+      {
+        "id": "BreedFarm",
+        "names": {
+          "en": "Breeding Farm",
+          "zh_hans": "配种牧场",
+          "ja": "配合牧場"
+        },
+        "tech_level_cap": 19,
+        "tech_cost": 2,
+        "is_boss_tech": true,
+        "require_defeat_tower_boss": "ForestBoss",
+        "required_build_work": 15000.0,
+        "required_energy_type": "None",
+        "consume_energy_speed": 0.0,
+        "auto_work_amount_by_sec": null,
+        "breed_required_real_time": null,
+        "target_item_ids": null,
+        "materials": [
+          {
+            "item_id": "Processed_Wood",
+            "names": {
+              "en": "Wooden Board",
+              "zh_hans": "木板",
+              "ja": "木板"
+            },
+            "count": 10
+          },
+          {
+            "item_id": "Stone",
+            "names": {
+              "en": "Stone",
+              "zh_hans": "石头",
+              "ja": "石"
+            },
+            "count": 20
+          },
+          {
+            "item_id": "Fiber",
+            "names": {
+              "en": "Fiber",
+              "zh_hans": "纤维",
+              "ja": "繊維"
+            },
+            "count": 50
+          }
+        ]
+      }
+    ]
+  },
+  "q5_passives_surgery_and_active_skills": {
+    "standard_passives_v105_count": 115,
+    "standard_passives_v11_count": 125,
+    "new_standard_passives": [
+      {
+        "id": "WorldTreeDragon",
+        "names": {
+          "en": "Homeostasis",
+          "zh_hans": "恒稳态",
+          "ja": "ホメオスタシス"
+        },
+        "rank": 5,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "AutoHPRegeneRate",
+            "target_type": "ToSelf",
+            "value": 1000.0
+          },
+          {
+            "effect_type": "RideDamageInvalid_ForTrainer",
+            "target_type": "ToTrainer",
+            "value": 0.0
+          },
+          {
+            "effect_type": "WorldTreeDecayImmunity",
+            "target_type": "ToSelfAndTrainer",
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "id": "GrassBoss",
+        "names": {
+          "en": "Gimme That!",
+          "zh_hans": "交出来！",
+          "ja": "寄越しなさい！"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "GainItemDrop",
+            "target_type": "ToSelfAndTrainer",
+            "value": 30.0
+          },
+          {
+            "effect_type": "DefeatEnemy_DropMoney",
+            "target_type": "ToSelfAndTrainer",
+            "value": 10.0
+          },
+          {
+            "effect_type": "GainItemDrop",
+            "target_type": "ToActiveOtomo",
+            "value": 30.0
+          },
+          {
+            "effect_type": "DefeatEnemy_DropMoney",
+            "target_type": "ToActiveOtomo",
+            "value": 10.0
+          }
+        ]
+      },
+      {
+        "id": "ForestBoss",
+        "names": {
+          "en": "Defender's Verdict",
+          "zh_hans": "保护执行",
+          "ja": "愛護執行"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "DamageRateToPal",
+            "target_type": "ToSelf",
+            "value": -999.0
+          },
+          {
+            "effect_type": "DamageRateToHuman",
+            "target_type": "ToSelf",
+            "value": 150.0
+          }
+        ]
+      },
+      {
+        "id": "ElectricBoss",
+        "names": {
+          "en": "Flameheart",
+          "zh_hans": "烈焰之心",
+          "ja": "フレイムハート"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "Dance_StackBuff",
+            "target_type": "ToSelf",
+            "value": 3.0
+          }
+        ]
+      },
+      {
+        "id": "DesertBoss",
+        "names": {
+          "en": "Above the Law",
+          "zh_hans": "治外法权",
+          "ja": "治外法権"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "ShopSellPrice_Money_Increase",
+            "target_type": "ToSelf",
+            "value": 25.0
+          },
+          {
+            "effect_type": "ShopBuyPrice_Money_Increase",
+            "target_type": "ToSelf",
+            "value": -25.0
+          }
+        ]
+      },
+      {
+        "id": "SnowBoss",
+        "names": {
+          "en": "DNA Modification",
+          "zh_hans": "基因改造",
+          "ja": "遺伝子改造"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "LabResearchSpeed",
+            "target_type": "ToBuildObject",
+            "value": 30.0
+          },
+          {
+            "effect_type": "MutationRate",
+            "target_type": "ToBuildObject",
+            "value": 2.0
+          }
+        ]
+      },
+      {
+        "id": "SakurajimaBoss",
+        "names": {
+          "en": "Moonflower Blade",
+          "zh_hans": "月花美刃",
+          "ja": "月花美刃"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "MoveSpeed",
+            "target_type": "ToTrainer",
+            "value": 15.0
+          }
+        ]
+      },
+      {
+        "id": "SnowTigerBeastman_otomo",
+        "names": {
+          "en": "Conviction",
+          "zh_hans": "矢志不移",
+          "ja": "不退転"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "LeanBackInvalid_ForPassiveSkill",
+            "target_type": "ToSelf",
+            "value": 0.0
+          },
+          {
+            "effect_type": "KnockbackInvalid_ForPassiveSkill",
+            "target_type": "ToSelf",
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "id": "VikingBoss",
+        "names": {
+          "en": "Tenacity",
+          "zh_hans": "不屈不挠",
+          "ja": "不撓不屈"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "LeanBackInvalid_ForPassiveSkill",
+            "target_type": "ToSelf",
+            "value": 0.0
+          },
+          {
+            "effect_type": "KnockbackInvalid_ForPassiveSkill",
+            "target_type": "ToSelf",
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "id": "SorajimaBoss",
+        "names": {
+          "en": "Still Waters",
+          "zh_hans": "澄心如镜",
+          "ja": "明鏡止水"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "add_rare_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "ResistAdditionalEffect_All",
+            "target_type": "ToSelf",
+            "value": 100.0
+          },
+          {
+            "effect_type": "AutoHPRegeneRate",
+            "target_type": "ToSelf",
+            "value": 500.0
+          },
+          {
+            "effect_type": "DamageRateByHighHP",
+            "target_type": "ToSelf",
+            "value": 50.0
+          }
+        ]
+      }
+    ],
+    "new_gym_display_passives": [
+      {
+        "id": "GYM_ElecPanda_Otomo",
+        "names": {
+          "en": "Get 'Em!",
+          "zh_hans": "动手吧！",
+          "ja": "やっちゃえ！"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "PartnerSkillExecuting_AttackDefenseUp",
+            "target_type": "ToSelf",
+            "value": 50.0
+          }
+        ]
+      },
+      {
+        "id": "GYM_LilyQueen_otomo",
+        "names": {
+          "en": "Loving Encouragement",
+          "zh_hans": "慈爱鼓舞",
+          "ja": "慈愛の激励"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "HealTarget_AttackUp",
+            "target_type": "ToSelf",
+            "value": 50.0
+          }
+        ]
+      },
+      {
+        "id": "GYM_ThunderDragonMan_otomo",
+        "names": {
+          "en": "Prime Beat",
+          "zh_hans": "极限脉动",
+          "ja": "プライムビート"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "Dance_StackBuff",
+            "target_type": "ToSelf",
+            "value": 1.0
+          }
+        ]
+      },
+      {
+        "id": "GYM_Horus_otomo",
+        "names": {
+          "en": "Lord of the Sands",
+          "zh_hans": "沙域之主",
+          "ja": "砂場の主"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "GainItemDrop_BountyProof",
+            "target_type": "ToSelfAndTrainer",
+            "value": 100.0
+          },
+          {
+            "effect_type": "GainItemDrop_BountyProof",
+            "target_type": "ToActiveOtomo",
+            "value": 100.0
+          }
+        ]
+      },
+      {
+        "id": "GYM_BlackGriffon_otomo",
+        "names": {
+          "en": "Modified Organism",
+          "zh_hans": "生物改造",
+          "ja": "生体改変"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "Sanity_DecreaseInvalid",
+            "target_type": "ToSelf",
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "id": "GYM_MoonQueen_otomo",
+        "names": {
+          "en": "Lunatic Bloom",
+          "zh_hans": "狂花碎月",
+          "ja": "狂花粋月"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "MoveSpeed",
+            "target_type": "ToTrainer",
+            "value": 15.0
+          }
+        ]
+      },
+      {
+        "id": "GYM_BlueSkyDragon_otomo",
+        "names": {
+          "en": "Flawless",
+          "zh_hans": "天衣无缝",
+          "ja": "天衣無縫"
+        },
+        "rank": 4,
+        "add_pal": false,
+        "lottery_weight": 100,
+        "effects": [
+          {
+            "effect_type": "ResistAdditionalEffect_All",
+            "target_type": "ToSelf",
+            "value": 100.0
+          },
+          {
+            "effect_type": "ElementResist_All",
+            "target_type": "ToSelf",
+            "value": 15.0
+          },
+          {
+            "effect_type": "MoveSpeed",
+            "target_type": "ToSelf",
+            "value": 20.0
+          },
+          {
+            "effect_type": "PalSP_Increase",
+            "target_type": "ToSelf",
+            "value": 50.0
+          }
+        ]
+      }
+    ],
+    "existing_passive_rank_changes": [
+      {
+        "id": "MutationPal_Babysitter",
+        "name": "Babysitter",
+        "v105_rank": 4,
+        "v11_rank": 6
+      },
+      {
+        "id": "MutationPal_ExplosionResist",
+        "name": "Heavily Armored",
+        "v105_rank": 4,
+        "v11_rank": 6
+      },
+      {
+        "id": "MutationPal_Mutant",
+        "name": "Idiosyncratic",
+        "v105_rank": 4,
+        "v11_rank": 6
+      },
+      {
+        "id": "MutationPal_Immortal",
+        "name": "Immortality",
+        "v105_rank": 4,
+        "v11_rank": 6
+      },
+      {
+        "id": "RideJumpCount_Increase2",
+        "name": "Sky Strider",
+        "v105_rank": 4,
+        "v11_rank": 6
+      }
+    ],
+    "surgery_table_v105_count": 54,
+    "surgery_table_v11_count": 54,
+    "surgery_table_diffs": [],
+    "active_skills_total_rows": 398,
+    "active_skills_enabled_rows": 389,
+    "new_or_unmapped_active_skills": [
+      {
+        "row": "NewRow_88",
+        "id": "Unique_BluePlatypus_Toboggan",
+        "names": {
+          "en": "Surfing Slam",
+          "zh_hans": "乘风破浪",
+          "ja": "サーフィンタックル"
+        },
+        "element": "Water",
+        "power": 100,
+        "cooldown_s": 120.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_3",
+        "id": "Human_Punch",
+        "names": {
+          "en": "Punch",
+          "zh_hans": "击打",
+          "ja": "パンチ"
+        },
+        "element": "Normal",
+        "power": 12,
+        "cooldown_s": 1.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_42",
+        "id": "Throw",
+        "names": {
+          "en": "en Text",
+          "zh_hans": "zh-Hans Text",
+          "ja": "-"
+        },
+        "element": "Normal",
+        "power": 60,
+        "cooldown_s": 1.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_83",
+        "id": "Scratch",
+        "names": {
+          "en": "en Text",
+          "zh_hans": "zh-Hans Text",
+          "ja": "-"
+        },
+        "element": "Normal",
+        "power": 100,
+        "cooldown_s": 2.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_182",
+        "id": "Unique_LilyQueen_WindBarrier",
+        "names": {
+          "en": "Wind Barrier",
+          "zh_hans": "风之结界",
+          "ja": "-"
+        },
+        "element": "Leaf",
+        "power": 60,
+        "cooldown_s": 4.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_236",
+        "id": "Unique_YakushimaBoss002_PhantasmalDeathray",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 450,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_237",
+        "id": "Unique_YakushimaBoss002_PhantasmalEye",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 25,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_238",
+        "id": "Unique_YakushimaBoss002_PhantasmalBolt",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 80,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_239",
+        "id": "Unique_YakushimaBoss002_PhantasmalSphere",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 180,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_246",
+        "id": "Unique_Yakushima_MouthTossin",
+        "names": {
+          "en": "Frenzied Charge",
+          "zh_hans": "高速突击",
+          "ja": "高速突進"
+        },
+        "element": "Dark",
+        "power": 300,
+        "cooldown_s": 15.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_247",
+        "id": "Unique_YakushimaBoss001_Green_PhantasmalBolt",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 40,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_248",
+        "id": "Unique_YakushimaBoss001_Green_PhantasmalEye",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 10,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_249",
+        "id": "Unique_YakushimaBoss001_Green_PhantasmalSphere",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 90,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_250",
+        "id": "Unique_YakushimaBoss001_Green_PhantasmalDeathray",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 200,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_261",
+        "id": "Unique_BluePlatypus_Toboggan_Fire",
+        "names": {
+          "en": "Fire Tackle",
+          "zh_hans": "热浪滚滚",
+          "ja": "ファイアータックル"
+        },
+        "element": "Fire",
+        "power": 115,
+        "cooldown_s": 120.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_273",
+        "id": "Unique_YakushimaBoss002_2_PhantasmalDeathray",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 450,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_274",
+        "id": "Unique_YakushimaBoss002_2_PhantasmalEye",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 25,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_275",
+        "id": "Unique_YakushimaBoss002_2_PhantasmalBolt",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 80,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_276",
+        "id": "Unique_YakushimaBoss002_2_PhantasmalSphere",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 180,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_277",
+        "id": "Unique_YakushimaBoss001_Green_2_PhantasmalBolt",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 40,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_278",
+        "id": "Unique_YakushimaBoss001_Green_2_PhantasmalEye",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 10,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_279",
+        "id": "Unique_YakushimaBoss001_Green_2_PhantasmalSphere",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 90,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_280",
+        "id": "Unique_YakushimaBoss001_Green_2_PhantasmalDeathray",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 200,
+        "cooldown_s": 45.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_314",
+        "id": "Unique_KingWhale_TidalBore",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Water",
+        "power": 1000,
+        "cooldown_s": 30.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_315",
+        "id": "Unique_Ronin_Iai_PartnerSkill",
+        "names": {
+          "en": "Iaigiri",
+          "zh_hans": "居合斩",
+          "ja": "居合斬り"
+        },
+        "element": "Fire",
+        "power": 160,
+        "cooldown_s": 12.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_335",
+        "id": "Unique_ThunderDragonMan_GYM_Act",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Electricity",
+        "power": 1,
+        "cooldown_s": 30.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_337",
+        "id": "Unique_KingWhale_SuperTidalBore",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Water",
+        "power": 1000,
+        "cooldown_s": 30.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_352",
+        "id": "Unique_LilyQueen_GYM_Act",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Leaf",
+        "power": 1,
+        "cooldown_s": 60.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_354",
+        "id": "Unique_MoonQueen_GYM_Act",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Normal",
+        "power": 1,
+        "cooldown_s": 300.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_362",
+        "id": "Unique_WorldTreeDragon_PaldiumShot",
+        "names": {
+          "en": "Earthgrazer",
+          "zh_hans": "掠地流星",
+          "ja": "アースグレイザー"
+        },
+        "element": "None",
+        "power": 400,
+        "cooldown_s": 5.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_363",
+        "id": "Unique_WorldTreeDragon_PaldiumCannon",
+        "names": {
+          "en": "Hyper Blazar",
+          "zh_hans": "耀变喷流",
+          "ja": "ハイパーブレーザー"
+        },
+        "element": "None",
+        "power": 700,
+        "cooldown_s": 20.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_364",
+        "id": "Unique_WorldTreeDragon_Supernova",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 2500,
+        "cooldown_s": 99.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_365",
+        "id": "Unique_WorldTreeDragon_HaloBeam",
+        "names": {
+          "en": "Eclipse",
+          "zh_hans": "日环蚀",
+          "ja": "エクリプス"
+        },
+        "element": "None",
+        "power": 750,
+        "cooldown_s": 20.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_366",
+        "id": "Unique_WorldTreeDragon_PaldiumRain",
+        "names": {
+          "en": "Cascade Shower",
+          "zh_hans": "簇射星雨",
+          "ja": "カスケードシャワー"
+        },
+        "element": "None",
+        "power": 500,
+        "cooldown_s": 5.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_367",
+        "id": "Unique_WorldTreeDragon_LaserGliding",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 550,
+        "cooldown_s": 5.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_368",
+        "id": "Unique_WorldTreeDragon_HaloCutter",
+        "names": {
+          "en": "Arc Pulsar",
+          "zh_hans": "脉冲星环",
+          "ja": "アークパルサー"
+        },
+        "element": "None",
+        "power": 600,
+        "cooldown_s": 10.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_369",
+        "id": "Unique_WorldTreeDragon_PaldiumExplosion",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 800,
+        "cooldown_s": 60.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_371",
+        "id": "Unique_LilyQueen_LilyHealing_Boss",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Leaf",
+        "power": 0,
+        "cooldown_s": 300.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_376",
+        "id": "Unique_MoonQueen_GYM_Hard_Act",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Normal",
+        "power": 1,
+        "cooldown_s": 300.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_386",
+        "id": "Unique_WorldTreeDragon_BigBang",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 900,
+        "cooldown_s": 60.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_390",
+        "id": "WorldTreeDragon_PartnerSkill",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "None",
+        "power": 500,
+        "cooldown_s": 0.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_391",
+        "id": "Unique_TowerBoss_Otomo_MeleeCombo",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Normal",
+        "power": 100,
+        "cooldown_s": 2.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_392",
+        "id": "Unique_KingWhale_SuperTidalBore_Ultra",
+        "names": {
+          "en": null,
+          "zh_hans": null,
+          "ja": null
+        },
+        "element": "Water",
+        "power": 9999,
+        "cooldown_s": 30.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_393",
+        "id": "Unique_KingWhale_Maelstrom_Ultra",
+        "names": {
+          "en": "Apex Maelstrom",
+          "zh_hans": "漩涡狂澜",
+          "ja": "ハイメイルストローム"
+        },
+        "element": "Water",
+        "power": 600,
+        "cooldown_s": 24.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_394",
+        "id": "Unique_KingWhale_HomingBubble_Ultra",
+        "names": {
+          "en": "Apex Bubble Rain",
+          "zh_hans": "泡沫骤雨",
+          "ja": "ハイバブルレイン"
+        },
+        "element": "Water",
+        "power": 240,
+        "cooldown_s": 12.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_395",
+        "id": "Unique_KingWhale_AquaTornado_Ultra",
+        "names": {
+          "en": "Apex Aqua Tornado",
+          "zh_hans": "飓风召来",
+          "ja": "ハイアクアトルネード"
+        },
+        "element": "Water",
+        "power": 960,
+        "cooldown_s": 40.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_396",
+        "id": "Unique_KingWhale_AquaBlade_Ultra",
+        "names": {
+          "en": "Apex Aqua Blade",
+          "zh_hans": "惊涛万仞",
+          "ja": "ハイマリンブレード"
+        },
+        "element": "Water",
+        "power": 360,
+        "cooldown_s": 16.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_397",
+        "id": "CreepingBubble_Ultra",
+        "names": {
+          "en": "Apex Creeping Bubbles",
+          "zh_hans": "泡沫漫涌",
+          "ja": "ハイバブルマーチ"
+        },
+        "element": "Water",
+        "power": 240,
+        "cooldown_s": 12.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_398",
+        "id": "Unique_KingWhale_WaveTackle_Ultra",
+        "names": {
+          "en": "Apex Tidal Charge",
+          "zh_hans": "潮涌骇浪",
+          "ja": "ハイタイダルチャージ"
+        },
+        "element": "Water",
+        "power": 480,
+        "cooldown_s": 20.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_399",
+        "id": "Unique_KingWhale_Breaching_Ultra",
+        "names": {
+          "en": "Apex Grand Breach",
+          "zh_hans": "巨鲸覆海",
+          "ja": "ハイグランドブリーチ"
+        },
+        "element": "Water",
+        "power": 840,
+        "cooldown_s": 30.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": false
+      },
+      {
+        "row": "NewRow_400",
+        "id": "Unique_ForestBoss_Otomo_MeleeCombo",
+        "names": {
+          "en": "Defender's Spear",
+          "zh_hans": "守护枪术",
+          "ja": "愛護槍術"
+        },
+        "element": "Leaf",
+        "power": 100,
+        "cooldown_s": 5.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_401",
+        "id": "Unique_SakurajimaBoss_Otomo_MeleeCombo",
+        "names": {
+          "en": "Moonflower Dance",
+          "zh_hans": "月花之舞",
+          "ja": "月花の舞"
+        },
+        "element": "Dark",
+        "power": 100,
+        "cooldown_s": 5.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_402",
+        "id": "Unique_VikingBoss_Otomo_MeleeCombo",
+        "names": {
+          "en": "Ice-Shattering Hammer",
+          "zh_hans": "碎冰锤",
+          "ja": "氷砕槌"
+        },
+        "element": "Ice",
+        "power": 100,
+        "cooldown_s": 5.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      },
+      {
+        "row": "NewRow_403",
+        "id": "Unique_SorajimaBoss_Otomo_MeleeCombo",
+        "names": {
+          "en": "Azure Dracofist",
+          "zh_hans": "苍龙拳",
+          "ja": "蒼龍拳"
+        },
+        "element": "Water",
+        "power": 100,
+        "cooldown_s": 5.0,
+        "ignore_random_inherit": true,
+        "in_waza_master_level": true
+      }
+    ]
+  },
+  "q6_skins_and_tower_boss_allies": {
+    "dt_skin_data_table_total": 50,
+    "skins": [
+      {
+        "index": 0,
+        "id": "PinkCat_Skin001",
+        "target_pal": "PinkCat",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Sunglasses Cattiva",
+          "zh_hans": "墨镜捣蛋猫",
+          "ja": "サングラスツッパニャン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 1,
+        "id": "WeaselDragon_Skin001",
+        "target_pal": "WeaselDragon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": 21001,
+        "names": {
+          "en": "Summer Chillet",
+          "zh_hans": "鼬鼬夏日",
+          "ja": "サマースタイルオコチョ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 2,
+        "id": "LazyDragon_Skin001",
+        "target_pal": "LazyDragon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": 21002,
+        "names": {
+          "en": "Golden Relaxaurus",
+          "zh_hans": "土豪金佩克龙",
+          "ja": "ゴールデンペコドン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 3,
+        "id": "SkyDragon_Skin001",
+        "target_pal": "SkyDragon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": 21003,
+        "names": {
+          "en": "Sailor Quivern",
+          "zh_hans": "水手服天羽龙",
+          "ja": "セーラーフェスキー"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 4,
+        "id": "PlantSlime_Skin001",
+        "target_pal": "PlantSlime",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Pudding à la Gumoss",
+          "zh_hans": "甜点叶泥泥",
+          "ja": "スイートナエモチ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 5,
+        "id": "IceHorse_Skin001",
+        "target_pal": "IceHorse",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Noble Frostallion",
+          "zh_hans": "贵族唤冬兽",
+          "ja": "貴公子グレイシャル"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 6,
+        "id": "Penguin_Skin001",
+        "target_pal": "Penguin",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Pirate Pengullet",
+          "zh_hans": "海盗企丸丸",
+          "ja": "パイレーツペンタマ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 7,
+        "id": "NegativeKoala_Skin001",
+        "target_pal": "NegativeKoala",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Party Night Depresso",
+          "zh_hans": "彻夜狂欢瞅什魔",
+          "ja": "パーティナイトンダコアラ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 8,
+        "id": "CatMage_Skin001",
+        "target_pal": "CatMage",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Spectacled Katress",
+          "zh_hans": "眼镜暗巫猫",
+          "ja": "めがねスタイルクレメーオ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 9,
+        "id": "NegativeKoala_Skin002",
+        "target_pal": "NegativeKoala",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Wage Slave Depresso",
+          "zh_hans": "上班族瞅什魔",
+          "ja": "平社員ンダコアラ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 10,
+        "id": "LilyQueen_Skin001",
+        "target_pal": "LilyQueen",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Teatime Lyleen",
+          "zh_hans": "下午茶时光百合女王",
+          "ja": "ティータイムリリクイン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 11,
+        "id": "PinkCat_Skin002",
+        "target_pal": "PinkCat",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Kindergarten Cattiva",
+          "zh_hans": "儿童风捣蛋猫",
+          "ja": "おこさまスタイルツッパニャン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 12,
+        "id": "ThunderDragonMan_Skin001",
+        "target_pal": "ThunderDragonMan",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Overcharged Orserk",
+          "zh_hans": "过载波鲁杰克斯",
+          "ja": "オーバーロードボルゼクス"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 13,
+        "id": "JetDragon_Skin001",
+        "target_pal": "JetDragon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Cyber Jetragon",
+          "zh_hans": "赛博风空涡龙",
+          "ja": "サイバースタイルジェッドラン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 14,
+        "id": "WeaselDragon_Skin002",
+        "target_pal": "WeaselDragon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Winter Style Chillet",
+          "zh_hans": "冬装疾旋鼬",
+          "ja": "スノースタイルオコチョ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 15,
+        "id": "Anubis_Skin001",
+        "target_pal": "Anubis",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Desert King Anubis",
+          "zh_hans": "沙漠之王阿努比斯",
+          "ja": "砂漠王アヌビス"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 16,
+        "id": "IceHorse_Skin002",
+        "target_pal": "IceHorse",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Royal Frostallion",
+          "zh_hans": "皇家唤冬兽",
+          "ja": "ロイヤルグレイシャル"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 17,
+        "id": "BlackGriffon_Skin001",
+        "target_pal": "BlackGriffon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "White Shadowbeak",
+          "zh_hans": "白羽异构格里芬",
+          "ja": "ホワイトゼノグリフ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 18,
+        "id": "PinkCat_Skin003",
+        "target_pal": "PinkCat",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Halloween Cattiva",
+          "zh_hans": "万圣节捣蛋猫",
+          "ja": "ハロウィンツッパニャン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 19,
+        "id": "KendoFrog_Skin001",
+        "target_pal": "KendoFrog",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Halloween Croajiro",
+          "zh_hans": "万圣节武道蛙",
+          "ja": "ハロウィンブシガエル"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 20,
+        "id": "WeaselDragon_Fire_Skin002",
+        "target_pal": "WeaselDragon_Fire",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Winter Style Chillet Ignis",
+          "zh_hans": "冬装桃旋鼬",
+          "ja": "スノースタイルモモチョ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 21,
+        "id": "PinkCat_Skin004",
+        "target_pal": "PinkCat",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Lucky Cattiva",
+          "zh_hans": "招财捣蛋猫",
+          "ja": "招きツッパニャン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 22,
+        "id": "WeaselDragon_Skin003",
+        "target_pal": "WeaselDragon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Lion-Dancer Chillet",
+          "zh_hans": "舞狮疾旋鼬",
+          "ja": "獅子舞オコチョ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 23,
+        "id": "WeaselDragon_Fire_Skin003",
+        "target_pal": "WeaselDragon_Fire",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Lion-Dancer Chillet Ignis",
+          "zh_hans": "舞狮桃旋鼬",
+          "ja": "獅子舞モモチョ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 24,
+        "id": "LilyQueen_Skin002",
+        "target_pal": "LilyQueen",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Fortune-Bringer Lyleen",
+          "zh_hans": "福到迎春百合女王",
+          "ja": "招福リリクイン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 25,
+        "id": "LilyQueen_Dark_Skin002",
+        "target_pal": "LilyQueen_Dark",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Fortune-Bringer Lyleen Noct",
+          "zh_hans": "花开富贵黑月女王",
+          "ja": "招福ルナクイン"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 26,
+        "id": "WeaselDragon_Skin004",
+        "target_pal": "WeaselDragon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Crown Chillet",
+          "zh_hans": "王冠疾旋鼬",
+          "ja": "クラウンオコチョ"
+        },
+        "batch": "pre_1_1_27"
+      },
+      {
+        "index": 27,
+        "id": "GrassBoss_Skin001",
+        "target_pal": "GrassBoss",
+        "skin_type": "Pal",
+        "auto_get": false,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Zoe's Halloween Costume",
+          "zh_hans": "佐伊的万圣节服装",
+          "ja": "ゾーイのハロウィン衣装"
+        },
+        "batch": "halloween_zoe_2"
+      },
+      {
+        "index": 28,
+        "id": "GYM_ElecPanda_Otomo_Skin001",
+        "target_pal": "GYM_ElecPanda_Otomo",
+        "skin_type": "Pal",
+        "auto_get": false,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Zoe's Halloween Costume(Zoe & Grizzbolt)",
+          "zh_hans": "佐伊的万圣节服装(佐伊 & 暴电熊)",
+          "ja": "ゾーイのハロウィン衣装(ゾーイ＆エレパンダ)"
+        },
+        "batch": "halloween_zoe_2"
+      },
+      {
+        "index": 29,
+        "id": "ClownRabbit_Skin001",
+        "target_pal": "ClownRabbit",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Dupin in Wonderland",
+          "zh_hans": "梦游仙境拉比耶尔",
+          "ja": "不思議の国のラピエール"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 30,
+        "id": "GhostDragon_Skin001",
+        "target_pal": "GhostDragon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Azure-Winged Skyrunner Eidrolon",
+          "zh_hans": "翱翔天际的苍翼灵曦龙",
+          "ja": "空を駆ける蒼翼レイバーン"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 31,
+        "id": "GhostDragon_Fire_Skin001",
+        "target_pal": "GhostDragon_Fire",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Crimson-Winged Nightlord Eidrolon Ignis",
+          "zh_hans": "主宰黑夜的赫翼狱熙龙",
+          "ja": "夜を統べる赫翼ヘルバーン"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 32,
+        "id": "GrassGolem_Skin001",
+        "target_pal": "GrassGolem",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Power Fusion Dualith",
+          "zh_hans": "超合体双心岩傀",
+          "ja": "超合体ウゴクゾー"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 33,
+        "id": "GrassGolem_Dark_Skin001",
+        "target_pal": "GrassGolem_Dark",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Dark Fusion Dualith Noct",
+          "zh_hans": "暗黑合体咒心岩傀",
+          "ja": "暗黒合体ノロウゾー"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 34,
+        "id": "PandaGirl_Skin001",
+        "target_pal": "PandaGirl",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Kung Fu Leafan",
+          "zh_hans": "功夫莉芳",
+          "ja": "カンフーリーファン"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 35,
+        "id": "SamuraiDog_Skin001",
+        "target_pal": "SamuraiDog",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Ronin Pupperai",
+          "zh_hans": "浪人宗铭丸",
+          "ja": "さすらいポチムネ"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 36,
+        "id": "Sekhmet_Skin001",
+        "target_pal": "Sekhmet",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Dancer Sekhmet",
+          "zh_hans": "舞姬塞赫麦特",
+          "ja": "踊り子セクメト"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 37,
+        "id": "ThunderFluffyBird_Skin001",
+        "target_pal": "ThunderFluffyBird",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Fly! Fly! Dynamoff",
+          "zh_hans": "翅膀！快扇！雷云鹫",
+          "ja": "FLY！FLY！ダイナモフ"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 38,
+        "id": "DreamDemon_Skin001",
+        "target_pal": "DreamDemon",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Sparkling Daedream",
+          "zh_hans": "闪耀寐魔",
+          "ja": "きらきらネムラム"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 39,
+        "id": "GhostBlackCat_Skin001",
+        "target_pal": "GhostBlackCat",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Sweet Dreams Wispaw",
+          "zh_hans": "晚安念影喵",
+          "ja": "おやすみニャンシー"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 40,
+        "id": "LeafMomonga_Skin001",
+        "target_pal": "LeafMomonga",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Rescue Squad Herbil",
+          "zh_hans": "救援队达鼠泥",
+          "ja": "レスキューモモンパ"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 41,
+        "id": "PurpleSpider_Skin001",
+        "target_pal": "PurpleSpider",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Punk Rock Tarantriss",
+          "zh_hans": "朋克摇滚桃蛛娘",
+          "ja": "パンクロックモモンチュラ"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 42,
+        "id": "Sheepball_Skin002",
+        "target_pal": "SheepBall",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Dapper Lamball",
+          "zh_hans": "绅士棉悠悠",
+          "ja": "ジェントルモコロン"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 43,
+        "id": "WingGolem_Skin001",
+        "target_pal": "WingGolem",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Commander Knocklem",
+          "zh_hans": "将军泰锋",
+          "ja": "将校テラナイト"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 44,
+        "id": "WingGolem_Fire_Skin001",
+        "target_pal": "WingGolem_Fire",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Marshal Knocklem Ignis",
+          "zh_hans": "元帅丹烽",
+          "ja": "元帥マグナイト"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 45,
+        "id": "Mutant_Skin001",
+        "target_pal": "Mutant",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Cyber Lunaris",
+          "zh_hans": "赛博秘斯媞雅",
+          "ja": "サイバーミステリア"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 46,
+        "id": "GYM_LilyQueen_Otomo_Skin001",
+        "target_pal": "GYM_LilyQueen_otomo",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Teatime Lyleen (Lily & Lyleen)",
+          "zh_hans": "下午茶时光百合女王(莉莉 & 百合女王)",
+          "ja": "ティータイムリリクイン(リリィ＆リリクイン)"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 47,
+        "id": "GYM_LilyQueen_Otomo_Skin002",
+        "target_pal": "GYM_LilyQueen_otomo",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Fortune-Bringer Lyleen (Lily & Lyleen)",
+          "zh_hans": "福到迎春百合女王(莉莉 & 百合女王)",
+          "ja": "招福リリクイン(リリィ＆リリクイン)"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 48,
+        "id": "GYM_BlackGriffon_Otomo_Skin001",
+        "target_pal": "GYM_BlackGriffon_otomo",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "White Shadowbeak (Victor & Shadowbeak)",
+          "zh_hans": "白羽异构格里芬(维克托 & 异构格里芬)",
+          "ja": "ホワイトゼノグリフ(ヴィクター＆ゼノグリフ)"
+        },
+        "batch": "v11_new_21"
+      },
+      {
+        "index": 49,
+        "id": "GYM_ThunderDragonMan_Otomo_Skin001",
+        "target_pal": "GYM_ThunderDragonMan_otomo",
+        "skin_type": "Pal",
+        "auto_get": true,
+        "platform_item_id_steam": -1,
+        "names": {
+          "en": "Overcharged Orserk (Axel & Orserk)",
+          "zh_hans": "过载波鲁杰克斯(阿克塞尔 & 波鲁杰克斯)",
+          "ja": "オーバーロードボルゼクス(アクセル＆ボルゼクス)"
+        },
+        "batch": "v11_new_21"
+      }
+    ],
+    "tower_boss_allies": [
+      {
+        "id": "GrassBoss",
+        "names": {
+          "en": "Zoe",
+          "zh_hans": "佐伊",
+          "ja": "ゾーイ"
+        },
+        "hp": 100,
+        "shot_attack": 100,
+        "melee_attack": 100,
+        "defense": 100,
+        "work_suitability": {
+          "EmitFlame": 3,
+          "Handcraft": 3
+        },
+        "passives": [
+          "GrassBoss"
+        ]
+      },
+      {
+        "id": "ForestBoss",
+        "names": {
+          "en": "Lily",
+          "zh_hans": "莉莉",
+          "ja": "リリィ"
+        },
+        "hp": 100,
+        "shot_attack": 100,
+        "melee_attack": 100,
+        "defense": 100,
+        "work_suitability": {
+          "Seeding": 3,
+          "Handcraft": 3
+        },
+        "passives": [
+          "ForestBoss"
+        ]
+      },
+      {
+        "id": "DesertBoss",
+        "names": {
+          "en": "Marcus",
+          "zh_hans": "马库斯",
+          "ja": "マーカス"
+        },
+        "hp": 100,
+        "shot_attack": 100,
+        "melee_attack": 100,
+        "defense": 100,
+        "work_suitability": {
+          "Handcraft": 3,
+          "ProductMedicine": 3,
+          "Transport": 1
+        },
+        "passives": [
+          "DesertBoss"
+        ]
+      },
+      {
+        "id": "ElectricBoss",
+        "names": {
+          "en": "Axel",
+          "zh_hans": "阿克塞尔",
+          "ja": "アクセル"
+        },
+        "hp": 100,
+        "shot_attack": 100,
+        "melee_attack": 100,
+        "defense": 100,
+        "work_suitability": {
+          "Handcraft": 3,
+          "Collection": 3
+        },
+        "passives": [
+          "ElectricBoss"
+        ]
+      },
+      {
+        "id": "SnowBoss",
+        "names": {
+          "en": "Victor",
+          "zh_hans": "维克托",
+          "ja": "ヴィクター"
+        },
+        "hp": 100,
+        "shot_attack": 100,
+        "melee_attack": 100,
+        "defense": 100,
+        "work_suitability": {
+          "Handcraft": 3,
+          "Cool": 3
+        },
+        "passives": [
+          "SnowBoss"
+        ]
+      },
+      {
+        "id": "SakurajimaBoss",
+        "names": {
+          "en": "Saya",
+          "zh_hans": "纱夜",
+          "ja": "サヤ"
+        },
+        "hp": 100,
+        "shot_attack": 100,
+        "melee_attack": 100,
+        "defense": 100,
+        "work_suitability": {
+          "Watering": 3,
+          "Handcraft": 3
+        },
+        "passives": [
+          "SakurajimaBoss"
+        ]
+      },
+      {
+        "id": "VikingBoss",
+        "names": {
+          "en": "Bjorn",
+          "zh_hans": "比约恩",
+          "ja": "ビョルン"
+        },
+        "hp": 100,
+        "shot_attack": 100,
+        "melee_attack": 100,
+        "defense": 100,
+        "work_suitability": {
+          "Handcraft": 3,
+          "Transport": 3
+        },
+        "passives": [
+          "VikingBoss"
+        ]
+      },
+      {
+        "id": "SorajimaBoss",
+        "names": {
+          "en": "Auri",
+          "zh_hans": "苍璃",
+          "ja": "アウリ"
+        },
+        "hp": 100,
+        "shot_attack": 100,
+        "melee_attack": 100,
+        "defense": 100,
+        "work_suitability": {
+          "Handcraft": 3,
+          "Mining": 3
+        },
+        "passives": [
+          "SorajimaBoss"
+        ]
+      }
+    ]
+  }
+}
